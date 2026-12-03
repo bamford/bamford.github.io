@@ -102,10 +102,10 @@ narrative: |
   Our outreach spans large-scale public participation and targeted engagement with the media and policy. Galaxy Zoo and the Zooniverse have involved millions of the public in genuine research across astronomy and beyond, engaging everyone from school children to retirees and providing training data that has been vital to the development of AI in science. I have presented this work in public talks, online videos, a television documentary, and a planetarium show; my [Galaxy Writer](https://writing.galaxyzoo.org) site remains in regular use worldwide for education and entertainment. 
 
 publications:
-  - title: "Euclid: Early Release Observations – The intracluster light and intracluster globular clusters of the Perseus cluster"
-    link: "https://ui.adsabs.harvard.edu/abs/2025A%26A...697A..13K/abstract"
-    authors: "Kluge, M., ..., __Bamford, S. P.__, et al."
-    conference: "2025, Astronomy & Astrophysics, 697, A13"
+  - title: "Euclid Quick Data Release (Q1). XLV. Data processing for intracluster light measurements"
+    link: "https://scixplorer.org/abs/2026arXiv261029682E/abstract"
+    authors: "Euclid Collaboration: __Bamford, S. P.__, et al."
+    conference: "2026, Astronomy & Astrophysics, accepted (arXiv:2610.29682)"
 
   - title: "A Robust Study of High-redshift Galaxies: Unsupervised Machine Learning for Characterizing Morphology with JWST up to z ∼ 8"
     link: "https://ui.adsabs.harvard.edu/abs/2024ApJ...962..164T/abstract"
