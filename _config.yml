@@ -66,6 +66,9 @@ author:
 #  bio    : "Astrophysics, machine learning and citizen science"
   location: "Nottingham, UK"
   links:
+    - label: "CV"
+      icon: "fas fa-fw fa-id-card"
+      url: "/cv/"
     - label: "ORCID"
       icon: "fab fa-orcid"
       url: "https://orcid.org/0000-0001-7821-7195"
