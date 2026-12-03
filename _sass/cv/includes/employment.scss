@@ -1,0 +1,40 @@
+.employment {
+    .title {
+        @include header;
+    }
+    .employment-item {
+        .role {
+            @include sub-header;
+	    margin-top:10px;
+        }
+        .company {
+            @include body-text;
+            font-weight: bold;
+            font-size: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            column-gap: 1em;
+            .time {
+                margin-left: auto;
+                color: var(--fg-color-title-sm);
+                font-weight: 100;
+            }
+        }
+        .details {
+            @include body-text;
+	    line-height: 1.3;
+	    p {
+		display: inline;
+	    }
+	    em {
+		color: var(--fg-color-title-sm);
+		font-weight: bold;
+		font-style: normal;
+	    }
+        }
+        .activities {
+            @include body-text;
+        }
+    }
+}
